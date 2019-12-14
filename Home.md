@@ -1,7 +1,7 @@
 
-nom de l'application                   Semence Distribution
+nom de l'application                                          Semence Distribution
 
-Équipe                                 Groupe 8
+Équipe                                                        Groupe 8
 
 Description de l'application
 
