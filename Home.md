@@ -6,7 +6,7 @@ nom de l'application                                          Semence Distributi
 Description de l'application: 
 Au Sénégal, l’état subventionne les semences pour les Paysans pendant chaque Hivernage.
 
-L'application permet aussi au ministère de pouvoir connaitre le nombre exact de paysans demandeurs et de synchroniser les informations entre les différents acteurs. 
+L'application permet au ministère de pouvoir connaitre le nombre exact de paysans demandeurs et de synchroniser les informations entre les différents acteurs. 
 
 L’Application permettra aux paysans de pouvoir faire leurs commandes et de suivre les évolutions,de recevoir des notification a l'arriver des semences.  
 
