@@ -9,9 +9,13 @@ Au Sénégal, l’état subventionne les semences pour les Paysans pendant chaqu
  Problème :
 
 	Des gens non cultivateurs profitent aux semences et les utilisent à d’autre fins (commerce)
+
 	Détournement des semences par Les responsables et gérants des entrepôts d’arachides. (Au niveau des demandes).
+
 	La majeure partie des paysans n’en bénéficie pas.
+
 	Non concordance entre l’offre et la demande.
+
 	Problème de communication et Absence de synchronisation de l’information entre les différents acteurs (les paysans, Chef de village (ou Chef de quartier), Responsables Entrepôts, ministère. 
 
 
