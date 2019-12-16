@@ -5,11 +5,12 @@ nom de l'application                                          Semence Distributi
 
 Description de l'application: 
 Au Sénégal, l’état subventionne les semences pour les Paysans pendant chaque Hivernage.
-      
-L’application permettra de faire un contrôle spécifique distinguant les cultivateurs et les non cultivateurs par l’avis du chef de village ou du chef de quartier qui aura a spécifié et à valider la demande de tout un chacun habitant dans sa localité.
-L’Application permettra aux paysans de pouvoir faire leurs commandes et de suivre les évolutions,de recevoir des notification a l'arriver des semences. 
- 
-L'application permet aussi au ministère de pouvoir connaitre le nombre exact de paysans demandeurs et de synchroniser les informations entre les différents acteurs.
+
+L'application permet aussi au ministère de pouvoir connaitre le nombre exact de paysans demandeurs et de synchroniser les informations entre les différents acteurs. 
+
+L’Application permettra aux paysans de pouvoir faire leurs commandes et de suivre les évolutions,de recevoir des notification a l'arriver des semences.  
+
+L’application permettra aussi, de faire un contrôle spécifique distinguant les cultivateurs et les non cultivateurs par l’avis du chef de village ou du chef de quartier qui aura a spécifié et à valider la demande de tout un chacun habitant dans sa localité.
 
 Proposition d'idée: Gestion de la distribution des Semences pendant la période Hivernale
 
