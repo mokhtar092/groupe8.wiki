@@ -16,16 +16,26 @@ Problème :
 7.	La majeure partie des paysans n’en bénéficie pas.
 8.	Non concordance entre l’offre et la demande.
 9.	Problème de communication et Absence de synchronisation de l’information entre les différents acteurs (les paysans, Chef de village (ou Chef de quartier), Responsables Entrepôts, ministre.
-e.
 
 
-L'application permet au ministère de pouvoir connaitre le nombre exact de paysans demandeurs et de synchroniser les informations entre les différents acteurs. 
+Les utilisateurs ciblés sont les cultivateurs, les gestionnaires d’entrepôt, les chefs de village (ou de quartier), et le ministère.
+Par exemple, un cultivateur Samba, cultive un champs d’arachide pendant l’hivernage .Comme il aura besoin de l’arachide et de l’angrais,il aimerait  utiliser une Application pour faire une demande d’obtention de semence et d’angrais,  de suivre l’évolution de sa demande ,et de recevoir des notifications en guise d’informations.
 
-L’Application permettra aux paysans de pouvoir faire leurs commandes et de suivre les évolutions,de recevoir des notification a l'arriver des semences.  
+Fonctionnalité 
 
-L’application permettra aussi, de faire un contrôle spécifique distinguant les cultivateurs et les non cultivateurs par l’avis du chef de village ou du chef de quartier qui aura a spécifié et à valider la demande de tout un chacun habitant dans sa localité.
+4.L’application permet au ministère de pouvoir connaitre le nombre exact de paysans demandeurs et de synchroniser les informations entre les différents acteurs.
 
-Proposition d'idée: Gestion de la distribution des Semences pendant la période Hivernale
+Permettre aux paysans de pouvoir faire leurs commandes et de suivre les évolutions.
+
+Permettre aux paysans de recevoir des notifications à l’arrivée des semences.
+
+Elle permet un contrôle spécifique distinguant les cultivateurs et les non cultivateurs par l’avis du chef de village( ou du chef de quartier ) qui aura a spécifié et à valider la demande de tout un chacun habitant dans sa localité.
+
+
+Après notre enquête, notre sujet a été apprécié positivement, c’est une idée d’actualité qui est en ce moment même discuté à l’assemblé nationale.
+
+L’application que nous voudrons concevoir est unique en son genre au Sénégal,
+Il n’y a pas encore d’entreprise ou de start-up proposant cette genre de solution
 
 
 (y compris le test de l'idée, du personnage, etc.)
