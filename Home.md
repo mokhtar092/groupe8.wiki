@@ -13,9 +13,9 @@ Problème :
 4.	 Privilèges Accordées à ceux qui ont des amis ou proche au ministère
 5.	Pas de recensement pour connaitre les cultivateurs et leur nombre exact.
 6.	Si vous avez des contentieux avec le chef du village (ou du quartier) vous pourriez ne pas en bénéficier 
-7.	La majeure partie des paysants n’en bénéficie pas.
+7.	La majeure partie des paysans n’en bénéficie pas.
 8.	Non concordance entre l’offre et la demande.
-9.	Problème de communication et Absence de synchronisation de l’information entre les différents acteurs (les paysants, Chef de village (ou Chef de quartier), Responsables Entrepôts, ministre.
+9.	Problème de communication et Absence de synchronisation de l’information entre les différents acteurs (les paysans, Chef de village (ou Chef de quartier), Responsables Entrepôts, ministre.
 e.
 
 
