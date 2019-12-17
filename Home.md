@@ -33,9 +33,9 @@ Permettre aux paysans de recevoir des notifications à l’arrivée des semences
 Elle permet un contrôle spécifique distinguant les cultivateurs et les non cultivateurs par l’avis du chef de village( ou du chef de quartier ) qui aura a spécifié et à valider la demande de tout un chacun habitant dans sa localité.
 
 
-Après notre enquête, notre sujet a été apprécié positivement, c’est une idée d’actualité qui est en ce moment même discuté à l’assemblé nationale.
+5.Après notre enquête, notre sujet a été apprécié positivement, c’est une idée d’actualité qui est en ce moment même discuté à l’assemblé nationale.
 
-L’application que nous voudrons concevoir est unique en son genre au Sénégal,
+6.L’application que nous voudrons concevoir est unique en son genre au Sénégal,
 Il n’y a pas encore d’entreprise ou de start-up proposant cette genre de solution
 
 
