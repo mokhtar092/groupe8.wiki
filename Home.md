@@ -7,6 +7,7 @@ Description de l'application:
 Au Sénégal, l’état subventionne les semences pour les Paysans durant les périodes d'hivernage
 
 Problème :
+
 2.	Des gens non cultivateurs profitent aux semences et les utilisent pour d’autre fins (commerce)
 3.	Détournement des semences par Les responsables et gérants des entrepôts . 
 4.	 Privilèges Accordées à ceux qui ont des amis ou proche au ministère
