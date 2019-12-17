@@ -19,6 +19,7 @@ Problème :
 
 
 Les utilisateurs ciblés sont les cultivateurs, les gestionnaires d’entrepôt, les chefs de village (ou de quartier), et le ministère.
+
 Par exemple, un cultivateur Samba, cultive un champs d’arachide pendant l’hivernage .Comme il aura besoin de l’arachide et de l’angrais,il aimerait  utiliser une Application pour faire une demande d’obtention de semence et d’angrais,  de suivre l’évolution de sa demande ,et de recevoir des notifications en guise d’informations.
 
 Fonctionnalité 
