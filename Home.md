@@ -11,7 +11,7 @@ Problème :
 2.	Des gens non cultivateurs profitent aux semences et les utilisent pour d’autre fins (commerce)
 3.	Détournement des semences par Les responsables et gérants des entrepôts . 
 4.	 Privilèges Accordées à ceux qui ont des amis ou proche au ministère
-5.	Pas de recensement pour connaitre les cultivateurs et leur notre exact.
+5.	Pas de recensement pour connaitre les cultivateurs et leur nombre exact.
 6.	Si vous avez des contentieux avec le chef du village (ou du quartier) vous pourriez ne pas en bénéficier 
 7.	La majeure partie des paysants n’en bénéficie pas.
 8.	Non concordance entre l’offre et la demande.
