@@ -24,7 +24,7 @@ Par exemple, un cultivateur Samba, cultive un champs d’arachide pendant l’hi
 
 Fonctionnalité 
 
-4.L’application permet au ministère de pouvoir connaitre le nombre exact de paysans demandeurs et de synchroniser les informations entre les différents acteurs.
+L’application permet au ministère de pouvoir connaitre le nombre exact de paysans demandeurs et de synchroniser les informations entre les différents acteurs.
 
 Permettre aux paysans de pouvoir faire leurs commandes et de suivre les évolutions.
 
@@ -33,10 +33,16 @@ Permettre aux paysans de recevoir des notifications à l’arrivée des semences
 Elle permet un contrôle spécifique distinguant les cultivateurs et les non cultivateurs par l’avis du chef de village( ou du chef de quartier ) qui aura a spécifié et à valider la demande de tout un chacun habitant dans sa localité.
 
 
-5.Après notre enquête, notre sujet a été apprécié positivement, c’est une idée d’actualité qui est en ce moment même discuté à l’assemblé nationale.
+Après notre enquête, notre sujet a été apprécié positivement, c’est une idée d’actualité qui est en ce moment même discuté à l’assemblé nationale.
 
-6.L’application que nous voudrons concevoir est unique en son genre au Sénégal,
+L’application que nous voudrons concevoir est unique en son genre au Sénégal,
 Il n’y a pas encore d’entreprise ou de start-up proposant cette genre de solution
+
+cette application a pour force d’être le pionnier dans ce domaine au senegal. Cependant,
+L’accès a l'internet peut poser de problèmes surtout pour les paysans.
+
+Etant donné que l’idée est actuellement  en train d’être discuter a l’assemblée nationale,nous pourrions Bénéficier d'une accompagnement de la part du ministère.
+
 
 
 (y compris le test de l'idée, du personnage, etc.)
