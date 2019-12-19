@@ -48,7 +48,9 @@ Etant donné que l’idée est actuellement  en train d’être discuter a l’a
 (y compris le test de l'idée, du personnage, etc.)
 
 Calendrier
+lien vers le Backlog :
 
+https://docs.google.com/spreadsheets/d/1v81TBlCTDe3mPhVsIs7OZp9KwL3TcGgmCKUfhoOXld4/edit?usp=sharing
 Product Backlog Google Docs du Product Backlog (cahier des charges ecrit avec des user stories)
 
 Architecture et design
