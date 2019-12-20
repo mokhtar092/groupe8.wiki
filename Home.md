@@ -26,12 +26,19 @@ Fonctionnalité
 
 L’application permet au ministère de pouvoir connaitre le nombre exact de paysans demandeurs et de synchroniser les informations entre les différents acteurs.
 
+l'application permettra au ministère de fournir tout les informations rapport aux semences(prix,qualité,quantité,transport et disponibilité)
+
 Permettre aux paysans de pouvoir faire leurs commandes et de suivre les évolutions.
 
 Permettre aux paysans de recevoir des notifications à l’arrivée des semences.
 
+Le chef de village ou le chef de quartier doit pouvoir à travers l'application notifié aux paysans  concerner que le produit est disponible et sera distribué à une date précise.
+
+L'application doit permettre au gérant de l’entrepôt de notifier au chef de village... que les semence sont arrivées
+
 Elle permet un contrôle spécifique distinguant les cultivateurs et les non cultivateurs par l’avis du chef de village( ou du chef de quartier ) qui aura a spécifié et à valider la demande de tout un chacun habitant dans sa localité.
 
+En effet ceci proposé met en « relation de confiance » le ministère et ses partenaires. 
 
 Après notre enquête, notre sujet a été apprécié positivement, c’est une idée d’actualité qui est en ce moment même discuté à l’assemblé nationale.
 
