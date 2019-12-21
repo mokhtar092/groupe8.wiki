@@ -45,7 +45,9 @@ Après notre enquête, notre sujet a été apprécié positivement, c’est une 
 L’application que nous voudrons concevoir est unique en son genre au Sénégal,
 Il n’y a pas encore d’entreprise ou de start-up proposant cette genre de solution
 
-cette application a pour force d’être le pionnier dans ce domaine au senegal. Cependant,
+Nous allons utiliser l'API 16 Jelly Bean parce que c'est dire la version 4.1 qui permet d'avoir accès à 99.2% des appareils qui est donc la meilleure option à prendre.
+
+cette application a pour force d’être le pionnier dans ce domaine au Sénégal. Cependant,
 L’accès a l'internet peut poser de problèmes surtout pour les paysans.
 
 Etant donné que l’idée est actuellement  en train d’être discuter a l’assemblée nationale,nous pourrions Bénéficier d'une accompagnement de la part du ministère.
