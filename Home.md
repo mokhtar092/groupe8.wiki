@@ -1,16 +1,16 @@
 
-nom de l'application                                          Semence Distribution
+Nom de l'application                                          Semence Distribution
 
 Équipe                                                        Groupe 8
 
 Description de l'application: 
-Au Sénégal, l’état subventionne les semences pour les Paysans durant les périodes d'hivernage
+Au Sénégal, l’état subventionne les semences pour les Paysans durant les périodes d'hivernages
 
 Problème :
 
-2.	Des gens non cultivateurs profitent aux semences et les utilisent pour d’autre fins (commerce)
+2.	Des gens non cultivateurs profitent aux semences et les utilisent pour d’autres fins (commerce)
 3.	Détournement des semences par Les responsables et gérants des entrepôts . 
-4.	 Privilèges Accordées à ceux qui ont des amis ou proche au ministère
+4.	Privilèges Accordés à ceux qui ont des amis ou proches au ministère
 5.	Pas de recensement pour connaitre les cultivateurs et leur nombre exact.
 6.	Si vous avez des contentieux avec le chef du village (ou du quartier) vous pourriez ne pas en bénéficier 
 7.	La majeure partie des paysans n’en bénéficie pas.
@@ -18,7 +18,7 @@ Problème :
 9.	Problème de communication et Absence de synchronisation de l’information entre les différents acteurs (les paysans, Chef de village (ou Chef de quartier), Responsables Entrepôts, ministre.
 
 
-Les utilisateurs ciblés sont les cultivateurs, les gestionnaires d’entrepôt, les chefs de village (ou de quartier), et le ministère.
+Les utilisateurs ciblés sont les cultivateurs, les gestionnaires d’entrepôts, les chefs de village (ou de quartier), et le ministère.
 
 Par exemple, un cultivateur Samba, cultive un champs d’arachide pendant l’hivernage .Comme il aura besoin de l’arachide et de l’angrais,il aimerait  utiliser une Application pour faire une demande d’obtention de semence et d’angrais,  de suivre l’évolution de sa demande ,et de recevoir des notifications en guise d’informations.
 
