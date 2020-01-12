@@ -20,19 +20,19 @@ Problème :
 
 Les utilisateurs ciblés sont les cultivateurs, les gestionnaires d’entrepôts, les chefs de village (ou de quartier), et le ministère.
 
-Par exemple, un cultivateur Samba, cultive un champs d’arachide pendant l’hivernage .Comme il aura besoin de l’arachide et de l’angrais,il aimerait  utiliser une Application pour faire une demande d’obtention de semence et d’angrais,  de suivre l’évolution de sa demande ,et de recevoir des notifications en guise d’informations.
+Par exemple, un cultivateur Samba, cultive un champs d’arachide pendant l’hivernage .Comme il aura besoin de l’arachide et de l’angrais,il aimerait  utiliser une Application pour faire une demande d’obtention de semence et d’engrais,  de suivre l’évolution de sa demande ,et de recevoir des notifications en guise d’informations.
 
 Fonctionnalité 
 
 L’application permet au ministère de pouvoir connaitre le nombre exact de paysans demandeurs et de synchroniser les informations entre les différents acteurs.
 
-l'application permettra au ministère de fournir tout les informations rapport aux semences(prix,qualité,quantité,transport et disponibilité)
+l'application permettra au ministère de fournir toutes les informations relatives aux semences(prix,qualité,quantité,transport et disponibilité)
 
 Permettre aux paysans de pouvoir faire leurs commandes et de suivre les évolutions.
 
 Permettre aux paysans de recevoir des notifications à l’arrivée des semences.
 
-Le chef de village ou le chef de quartier doit pouvoir à travers l'application notifié aux paysans  concerner que le produit est disponible et sera distribué à une date précise.
+Le chef de village ou le chef de quartier doit pouvoir à travers l'application ,notifier aux paysans  concerner que le produit est disponible et sera distribué à une date précise.
 
 L'application doit permettre au gérant de l’entrepôt de notifier au chef de village... que les semence sont arrivées
 
@@ -43,14 +43,18 @@ En effet ceci proposé met en « relation de confiance » le ministère et ses p
 Après notre enquête, notre sujet a été apprécié positivement, c’est une idée d’actualité qui est en ce moment même discuté à l’assemblé nationale.
 
 L’application que nous voudrons concevoir est unique en son genre au Sénégal,
-Il n’y a pas encore d’entreprise ou de start-up proposant cette genre de solution
 
-Nous allons utiliser l'API 16 Jelly Bean parce que c'est dire la version 4.1 qui permet d'avoir accès à 99.2% des appareils qui est donc la meilleure option à prendre.
+Il n’y a pas encore d’entreprise ou de start-up proposant ce genre de solution
+
+Nous allons utiliser l'API 16 Jelly Bean parce que c'est dire la version 4.1 qui permet d'avoir accès à 99.2% des 
+
+appareils qui est donc la meilleure option à prendre.
 
 cette application a pour force d’être le pionnier dans ce domaine au Sénégal. Cependant,
-L’accès a l'internet peut poser de problèmes surtout pour les paysans.
 
-Etant donné que l’idée est actuellement  en train d’être discuter a l’assemblée nationale,nous pourrions Bénéficier d'une accompagnement de la part du ministère.
+L’accès à l'internet peut poser de problèmes surtout pour les paysans.
+
+Etant donné que l’idée est actuellement  en train d’être discuter à l’assemblée nationale,nous pourrions Bénéficier d'un accompagnement de la part du ministère.
 
 
 
