@@ -2,11 +2,13 @@ _**Nom de l'application :**_ Semence Distribution
 
 _**Equipe**_: Equipe 8-semences
 
-**Ibrahima Thiam**
 
-**Mamadou Makhtar Mbaye**
+**Mamadou Makhtar Mbaye** | mbayemakhtar38@gmail.com
 
-**Sada Anne**
+**Ibrahima Thiam** | sada.anne@uadb.edu.sn
+
+**Sada Anne** | sada.anne@uadb.edu.sn
+
 
 _**Description de l'application :**_
 Semence Distribution est une application qui va gérer la distribution des semences au Sénégal en période hivernal. Son but est de permettre une distribution équitable et sécurisé des semences à travers le territoire national tout en offrant une suivie en temps réelle des commandes effectués.
