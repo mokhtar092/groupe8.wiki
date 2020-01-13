@@ -49,7 +49,7 @@ Par exemple, un cultivateur Samba, cultive un champs d’arachide pendant l’h
 
 
 ## **Fonctionalitées**:
-https://github.com/mokhtar092/groupe8/wiki/Probl%C3%A8matique
+
 
 
 _**Fonctionnalité**_
