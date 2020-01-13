@@ -97,12 +97,12 @@ Après notre enquête, notre sujet a été apprécié positivement, c’est une 
 **Il n’y a pas encore d’entreprise ou de start-up proposant ce genre de solution**
 
 
-_**Technologies API utilisés**_
+##  _**Technologies API utilisés**_
 
 Nous allons utiliser l'API 16 Jelly Bean parce que c'est dire la version 4.1 qui permet d'avoir accès à 99.2% des appareils qui est donc la meilleure option à prendre.
 
 
-_**SWOT**_
+##  _**SWOT**_
 
 1. cette application a pour force d’être le pionnier dans ce domaine au Sénégal. Cependant,
 
@@ -118,20 +118,14 @@ _**SWOT**_
 
 
 
-
-
-(y compris le test de l'idée, du personnage, etc.)
-
-
-
-_**Calendrier**_
+## _**Calendrier**_
 
 
 
 
 
 
-**Product Backlog** : [Google Docs du Product Backlog (cahier des charges écrit avec des user stories)](https://docs.google.com/spreadsheets/d/1v81TBlCTDe3mPhVsIs7OZp9KwL3TcGgmCKUfhoOXld4/edit?usp=sharing)
+ **Product Backlog** : [Google Docs du Product Backlog (cahier des charges écrit avec des user stories)](https://docs.google.com/spreadsheets/d/1v81TBlCTDe3mPhVsIs7OZp9KwL3TcGgmCKUfhoOXld4/edit?usp=sharing)
 
 
 
