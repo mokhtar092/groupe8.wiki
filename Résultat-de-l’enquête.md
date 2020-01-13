@@ -7,7 +7,7 @@ Après notre enquête, notre sujet a été apprécié positivement, c’est une 
 L’application que nous voudrons concevoir est unique en son genre au Sénégal car il n'existe pas encore. 
 
 
-** Ainsi,le souhait du ministre de l’agriculture est de digitaliser le secteur de la distribution des semences  **
+# Ainsi,le souhait du ministre de l’agriculture est de digitaliser le secteur de la distribution des semences  
 
 
 
