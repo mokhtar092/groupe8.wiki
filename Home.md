@@ -135,7 +135,7 @@ _**Product Backlog **_: [Google Docs du Product Backlog (cahier des charges écr
 
 
 
-Architecture et design
+[Architecture et design](https://app.slack.com/client/TPYJT09S8/CRNF4078Q/details)
 
 
 
