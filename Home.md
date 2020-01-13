@@ -84,7 +84,7 @@ Par exemple, un cultivateur Samba, cultive un champs d’arachide pendant l’h
 
 
 
-**Résultat de l’enquête**
+**## Résultat de l’enquête**
 
 Après notre enquête, notre sujet a été apprécié positivement, c’est une idée d’actualité qui est en ce moment même discutée à l’assemblée nationale.
 
