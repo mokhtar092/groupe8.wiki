@@ -15,7 +15,6 @@ _**Description de l'application :**_
 Semence Distribution est une application qui va gérer la distribution des semences au Sénégal en période hivernal. Son but est de permettre une distribution équitable et sécurisé des semences à travers le territoire national tout en offrant une suivie en temps réelle des commandes effectués.
 
 ## **Problématiques:**
-https://github.com/mokhtar092/groupe8/wiki/Probl%C3%A8matique-:
 
 _**Problèmatique :**_
 
