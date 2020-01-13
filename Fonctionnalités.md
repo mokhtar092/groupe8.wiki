@@ -23,4 +23,6 @@ produit est disponible et sera distribué à une date précise.
 6. L'application doit permettre au gérant de l’entrepôt de notifier au chef de village... que les semences sont arrivées
 
 
-7. Elle permet un contrôle spécifique distinguant les cultivateurs et les non cultivateurs par l’avis du chef de village( ou du chef de quartier ) qui aura a spécifié et à valider la demande de tout un chacun habitant dans sa localité.
+7. Elle permet un contrôle spécifique distinguant les cultivateurs et les non cultivateurs par l’avis du chef de village
+
+( ou du chef de quartier ) qui aura a spécifié et à valider la demande de tout un chacun habitant dans sa localité.
