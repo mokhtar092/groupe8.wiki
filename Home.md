@@ -1,6 +1,6 @@
 
-Nom de l'application Semence Distribution
-
+ **Nom de l'application:**
+ Semence Distribution
 
 
 Équipe Groupe 8
