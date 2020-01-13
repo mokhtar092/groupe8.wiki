@@ -14,25 +14,25 @@ Semence Distribution est une application qui va gérer la distribution des semen
 
 
 
-Problème :
+_**Problèmatique :**_
 
 
 
-2. 	Des gens non cultivateurs profitent aux semences et les utilisent pour d’autres fins (Commerce)
+	Des gens non cultivateurs profitent aux semences et les utilisent pour d’autres fins (Commerce)
 
-3. 	Détournement des semences par Les responsables et gérants des entrepôts .
+	Détournement des semences par Les responsables et gérants des entrepôts .
 
-4. 	Privilèges Accordés à ceux qui ont des amis ou proches au ministère
+	Privilèges Accordés à ceux qui ont des amis ou proches au ministère
 
-5. 	Pas de recensement pour connaitre les cultivateurs et leur nombre exact.
+	Pas de recensement pour connaitre les cultivateurs et leur nombre exact.
 
-6. 	Si vous avez des contentieux avec le chef du village (ou du quartier) vous pourriez ne pas en bénéficier
+	Si vous avez des contentieux avec le chef du village (ou du quartier) vous pourriez ne pas en bénéficier
 
-7. 	La majeure partie des paysans n’en bénéficient pas.
+ 	La majeure partie des paysans n’en bénéficient pas.
 
-8. 	Non concordence entre l’offre et la demande.
+	Non concordence entre l’offre et la demande.
 
-9. 	Problème de communication et Absence de synchronisation de l’information entre les différents acteurs (les paysans, Chef de village (ou Chef de quartier), responsables Entrepôts, ministre.
+	Problème de communication et Absence de synchronisation de l’information entre les différents acteurs (les paysans, Chef de village (ou Chef de quartier), responsables Entrepôts, ministre.
 
 
 
