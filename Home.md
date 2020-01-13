@@ -1,6 +1,6 @@
 _**Nom de l'application :**_ Semence Distribution
 
-_**Équipe **_: Equipe 8-semences
+_**_**Équipe **_**_: Equipe 8-semences
 
 **Ibrahima Thiam**
 
