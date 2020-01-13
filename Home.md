@@ -93,22 +93,20 @@ Après notre enquête, notre sujet a été apprécié positivement, c’est une 
 
 _**Technologies API utilisés**_
 
-Nous allons utiliser l'API 16 Jelly Bean parce que c'est dire la version 4.1 qui permet d'avoir accès à 99.2% des  
-appareils qui est donc la meilleure option à prendre.
+Nous allons utiliser l'API 16 Jelly Bean parce que c'est dire la version 4.1 qui permet d'avoir accès à 99.2% des appareils qui est donc la meilleure option à prendre.
 
 
 _SWOT_
-***
 
-cette application a pour force d’être le pionnier dans ce domaine au Sénégal. Cependant,
-
-
-
-L’accès à l'Internet peut poser de problèmes surtout pour les paysans.
+1. cette application a pour force d’être le pionnier dans ce domaine au Sénégal. Cependant,
 
 
 
-Etant donné que l’idée est actuellement en train d’être discutée à l’assemblée nationale ,nous pourrions Bénéficier d'un accompagnement de la part du ministère.
+2. L’accès à l'Internet peut poser de problèmes surtout pour les paysans.
+
+
+
+3. Etant donné que l’idée est actuellement en train d’être discutée à l’assemblée nationale ,nous pourrions Bénéficier d'un accompagnement de la part du ministère.
 
 
 
