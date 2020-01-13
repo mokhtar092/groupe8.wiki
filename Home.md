@@ -1,8 +1,11 @@
 _**Nom de l'application :**_ Semence Distribution
 
 _**Équipe **_: Equipe 8-semences
+
 **Ibrahima Thiam**
+
 **Mamadou Makhtar Mbaye**
+
 **Sada Anne**
 
 _**Description de l'application :**_
