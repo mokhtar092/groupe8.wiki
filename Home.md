@@ -1,5 +1,3 @@
-![](https://www.google.com/imgres?imgurl=http%3A%2F%2Fwww.fao.org%2Ftypo3temp%2Fpics%2F01e257dff3.jpg&imgrefurl=http%3A%2F%2Fwww.fao.org%2Fseeds%2Ffr%2F&docid=rqZiHCQxeVCQ2M&tbnid=OPFryJQF5nMgTM%3A&vet=10ahUKEwjWkdPsg4HnAhWBAGMBHeOcDJgQMwgsKAEwAQ..i&w=553&h=260&bih=694&biw=1517&q=semence%20distribution&ved=0ahUKEwjWkdPsg4HnAhWBAGMBHeOcDJgQMwgsKAEwAQ&iact=mrc&uact=8)
-
 
 _**Nom de l'application :**_ Semence Distribution
 
