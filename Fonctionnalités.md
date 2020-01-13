@@ -1,6 +1,3 @@
-## **_**Fonctionnalités**_**
-
-
 
 1. L’application permet au ministère de pouvoir connaitre le nombre exact de paysans demandeurs et de synchroniser les informations entre les différents acteurs.
 
