@@ -121,11 +121,11 @@ _**SWOT**_
 
 
 
-Calendrier
+_**Calendrier**_
 
 
 
-lien vers le Backlog :
+**lien vers le Backlog :**
 
 
 
