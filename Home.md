@@ -28,9 +28,9 @@ _**Problèmatique :**_
 
 5. 	Si vous avez des contentieux avec le chef du village (ou du quartier) vous pourriez ne pas en bénéficier
 
-6.  	La majeure partie des paysans n’en bénéficient pas.
+6.  	La majeure partie des paysans n'en bénéficient pas.
 
-7. 	Non concordence entre l’offre et la demande.
+7. 	Non concordance entre l’offre et la demande.
 
 8. 	Problème de communication et Absence de synchronisation de l’information entre les différents acteurs (les paysans, Chef de village (ou Chef de quartier), responsables Entrepôts, ministre.
 
