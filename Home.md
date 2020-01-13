@@ -18,21 +18,21 @@ _**Problèmatique :**_
 
 
 
-	Des gens non cultivateurs profitent aux semences et les utilisent pour d’autres fins (Commerce)
+1. Des gens non cultivateurs profitent aux semences et les utilisent pour d’autres fins (Commerce)
 
-	Détournement des semences par Les responsables et gérants des entrepôts .
+2. 	Détournement des semences par Les responsables et gérants des entrepôts .
 
-	Privilèges Accordés à ceux qui ont des amis ou proches au ministère
+3. 	Privilèges Accordés à ceux qui ont des amis ou proches au ministère
 
-	Pas de recensement pour connaitre les cultivateurs et leur nombre exact.
+4. 	Pas de recensement pour connaitre les cultivateurs et leur nombre exact.
 
-	Si vous avez des contentieux avec le chef du village (ou du quartier) vous pourriez ne pas en bénéficier
+5. 	Si vous avez des contentieux avec le chef du village (ou du quartier) vous pourriez ne pas en bénéficier
 
- 	La majeure partie des paysans n’en bénéficient pas.
+6.  	La majeure partie des paysans n’en bénéficient pas.
 
-	Non concordence entre l’offre et la demande.
+7. 	Non concordence entre l’offre et la demande.
 
-	Problème de communication et Absence de synchronisation de l’information entre les différents acteurs (les paysans, Chef de village (ou Chef de quartier), responsables Entrepôts, ministre.
+8. 	Problème de communication et Absence de synchronisation de l’information entre les différents acteurs (les paysans, Chef de village (ou Chef de quartier), responsables Entrepôts, ministre.
 
 
 
