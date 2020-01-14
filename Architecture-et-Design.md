@@ -14,7 +14,7 @@
 
 ![](https://github.com/mokhtar092/ARCHITECTURE-ET-DESIGN/blob/master/IMG-20200113-WA0013.jpg)
 
-Ensuite le chef de village à besoin de pouvoir ajouter c'est dire valider les paysans concernés et soit ajouter une commande pour un paysan et envoyer la requête vers le ministère en charge de la gestion de la distribution des semences.
+**4. Ensuite le chef de village à besoin de pouvoir ajouter c'est dire valider les paysans concernés et soit ajouter une commande pour un paysan et envoyer la requête vers le ministère en charge de la gestion de la distribution des semences.**
 
 ![](https://github.com/mokhtar092/ARCHITECTURE-ET-DESIGN/blob/master/IMG-20200113-WA0014.jpg)
 
