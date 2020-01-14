@@ -6,7 +6,7 @@ _**Equipe**_: Equipe 8-semences
 
 **Mamadou Makhtar Mbaye** | mbayemakhtar38@gmail.com
 
-**Ibrahima Thiam** | sada.anne@uadb.edu.sn
+**Ibrahima Thiam** | ibtkhalil@gmail.com
 
 **Sada Anne** | sada.anne@uadb.edu.sn
 
