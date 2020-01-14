@@ -9,3 +9,8 @@
 
 ![](https://github.com/mokhtar092/ARCHITECTURE-ET-DESIGN/blob/master/IMG-20200113-WA0011.jpg)
 
+
+3. **Appuyer sur le bouton voir ses messages (notifications ...)**
+
+![](https://github.com/mokhtar092/ARCHITECTURE-ET-DESIGN/blob/master/IMG-20200113-WA0013.jpg)
+
