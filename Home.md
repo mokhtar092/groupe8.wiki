@@ -172,6 +172,8 @@ Contenu
 
 
 **Sprint 1**
+***
+
 
 
 
@@ -184,6 +186,8 @@ Démo Sprint - vidéo et apk (ou équivalent)
 Rétrospective du printemps
 
 **Sprint 2**
+***
+
 
 
 
@@ -196,6 +200,8 @@ Démo Sprint - vidéo et apk (ou équivalent)
 Rétrospective du printemps
 
 **Sprint 3**
+***
+
 
 
 
@@ -208,10 +214,14 @@ Démo Sprint - vidéo et apk (ou équivalent)
 Rétrospective du printemps
 
 **Présentation finale**
+***
+
 
 
 
 **Affiche**
+***
+
 
 
 
