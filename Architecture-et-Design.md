@@ -7,5 +7,5 @@
 
 2. **Après avoir eu accès à son interface (ici nous prenons le cas du chef de village ) il consulte ses messages , à la possibilité de modifier si nécessaire et puis d'envoyer une requête .**
 
-![](https://github.com/mokhtar092/ARCHITECTURE-ET-DESIGN/blob/master/IMG-20200113-WA0011.jpg)
+               ![](https://github.com/mokhtar092/ARCHITECTURE-ET-DESIGN/blob/master/IMG-20200113-WA0011.jpg)
 
