@@ -14,6 +14,8 @@ _**Equipe**_: Equipe 8-semences
 
 **Sada Anne** | sada.anne@uadb.edu.sn
 
+![](https://github.com/mokhtar092/ARCHITECTURE-ET-DESIGN/blob/master/IMG-20200113-WA0011.jpg)
+
 
 _**Description de l'application :**_
 Semence Distribution est une application qui va gérer la distribution des semences au Sénégal en période hivernal. Son but est de permettre une distribution équitable et sécurisé des semences à travers le territoire national tout en offrant une suivie en temps réelle des commandes effectués.
