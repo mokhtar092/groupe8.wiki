@@ -14,7 +14,7 @@ _**Equipe**_: Equipe 8-semences
 
 **Sada Anne** | sada.anne@uadb.edu.sn
 
-![](https://github.com/mokhtar092/ARCHITECTURE-ET-DESIGN/blob/master/IMG-20200113-WA0011.jpg)
+![](https://github.com/mokhtar092/ARCHITECTURE-ET-DESIGN/blob/master/IMG-20200113-WA0027.jpg)
 
 
 _**Description de l'application :**_
