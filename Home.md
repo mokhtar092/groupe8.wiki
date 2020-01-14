@@ -159,7 +159,7 @@ Product Backlog : [Google Docs du Product Backlog (cahier des charges écrit ave
 
 
 
-Lien pour l'architecture et le design(https://github.com/mokhtar092/ARCHITECTURE-ET-DESIGN)
+[Lien de l'architecture et le design](https://github.com/mokhtar092/groupe8/wiki/Architecture-et-Design)
 
 
 
