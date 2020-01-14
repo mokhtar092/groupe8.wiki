@@ -155,11 +155,11 @@ Nous allons utiliser l'API 16 Jelly Bean parce que c'est dire la version 4.1 qui
 
 
 
-## ** Product Backlog **: [Google Docs du Product Backlog (cahier des charges écrit avec des user stories)](https://docs.google.com/spreadsheets/d/1v81TBlCTDe3mPhVsIs7OZp9KwL3TcGgmCKUfhoOXld4/edit?usp=sharing)
+Product Backlog : [Google Docs du Product Backlog (cahier des charges écrit avec des user stories)](https://docs.google.com/spreadsheets/d/1v81TBlCTDe3mPhVsIs7OZp9KwL3TcGgmCKUfhoOXld4/edit?usp=sharing)
 
 
 
-**[Lien pour l'architecture et le design]**(https://github.com/mokhtar092/ARCHITECTURE-ET-DESIGN)
+Lien pour l'architecture et le design(https://github.com/mokhtar092/ARCHITECTURE-ET-DESIGN)
 
 
 
