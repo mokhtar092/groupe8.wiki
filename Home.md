@@ -141,13 +141,13 @@ Contenu
 
 
 
- ### Planification du sprint
+Planification du sprint
 
-## Scrum
+Scrum
 
-## Démo Sprint - vidéo et apk (ou équivalent)
+Démo Sprint - vidéo et apk (ou équivalent)
 
-## Rétrospective du printemps
+Rétrospective du printemps
 
 **Sprint 2**
 
