@@ -1,7 +1,3 @@
-![téléchargement](https://github.com/mokhtar092/groupe8/tree/master)
-
-
-
 
 _**Nom de l'application :**_ Semence Distribution
 
