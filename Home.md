@@ -129,7 +129,7 @@ Nous allons utiliser l'API 16 Jelly Bean parce que c'est dire la version 4.1 qui
 
 
 
-## **[Lien pour l'architecture et le design]**(https://github.com/mokhtar092/groupe8/wiki/Architecture-et-Design)
+**[Lien pour l'architecture et le design]**(https://github.com/mokhtar092/groupe8/wiki/Architecture-et-Design)
 
 
 
