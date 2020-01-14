@@ -20,4 +20,4 @@
 
 
 
-Architecture
+[Architecture](https://github.com/mokhtar092/groupe8/wiki/Architecture)
