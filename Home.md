@@ -18,7 +18,7 @@ _**Equipe**_: Equipe 8-semences
 
 
 ## _**Description de l'application :**_
-Semence Distribution est une application qui va gérer la distribution des semences au Sénégal en période hivernal. Son but est de permettre une distribution équitable et sécurisé des semences à travers le territoire national tout en offrant une suivie en temps réelle des commandes effectués.
+Semence Distribution est une application qui va gérer la distribution des semences au Sénégal en période hivernal. Son but est de permettre une distribution équitable et sécurisé des semences à travers le territoire national tout en offrant un suivie en temps réelle des commandes effectués.
 
 
 ##  **Fonctionnalités**
