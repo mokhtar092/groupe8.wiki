@@ -129,7 +129,7 @@ Nous allons utiliser l'API 16 Jelly Bean parce que c'est dire la version 4.1 qui
 
 
 
-[Architecture et design](https://app.slack.com/client/TPYJT09S8/CRNF4078Q/details)
+[Lien pour l'architecture et le design](https://github.com/mokhtar092/groupe8/wiki/Architecture-et-Design)
 
 
 
