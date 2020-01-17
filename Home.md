@@ -23,9 +23,7 @@ Semence Distribution est une application qui va gérer la distribution des semen
 
 ##  **Fonctionnalités**
 
-1. L’application permet au ministère de pouvoir connaitre le nombre exact de paysans demandeurs et de synchroniser les 
-
-informations entre les différents acteurs.
+1. L’application permet au ministère de pouvoir connaitre le nombre exact de paysans demandeurs et de synchroniser les informations entre les différents acteurs.
 
 
 2. l'application permettra au ministère de fournir toutes les informations relatives aux 
