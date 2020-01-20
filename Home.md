@@ -160,7 +160,7 @@ _**Sprint 3 - 3 février au 10 février**_
 
 
 
-Product Backlog : [Google Docs du Product Backlog (cahier des charges écrit avec des user stories)](https://docs.google.com/spreadsheets/d/1v81TBlCTDe3mPhVsIs7OZp9KwL3TcGgmCKUfhoOXld4/edit?usp=sharing)
+ ## _**Product Backlog**_ : [Google Docs du Product Backlog (cahier des charges écrit avec des user stories)](https://docs.google.com/spreadsheets/d/1v81TBlCTDe3mPhVsIs7OZp9KwL3TcGgmCKUfhoOXld4/edit?usp=sharing)
 
 
 
