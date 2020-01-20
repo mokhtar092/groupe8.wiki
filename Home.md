@@ -187,10 +187,15 @@ _**Sprint goal :**_
 **US3** (Réception de notification)
 
 Scrum
+En ligne sur Slack
 
-Démo Sprint - vidéo et apk (ou équivalent)
+Démo Sprint
 
-Rétrospective du printemps
+[apk](lien)
+
+[video](lien)
+
+ Sprint rétrospective
 
 **Sprint 2**
 ***
