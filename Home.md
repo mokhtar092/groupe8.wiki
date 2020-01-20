@@ -195,7 +195,7 @@ Démo Sprint
 
 [video](lien)
 
- Sprint rétrospective
+ [ici](https://github.com/mokhtar092/groupe8/wiki/Sprint-1-Retrospective)
 
 
 **Sprint 2**
