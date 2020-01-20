@@ -178,12 +178,13 @@ Product Backlog : [Google Docs du Product Backlog (cahier des charges écrit ave
 ***
 Planification du sprint
 
-**Sprint goal : 
-US1 (Interface paysan)
+_**Sprint goal :**_ 
 
-US2 (Expérience utilisateur pour le paysan) 
+**US1** (Interface paysan)
 
-US3 (Réception de notification)**
+**US2** (Expérience utilisateur pour le paysan) 
+
+**US3** (Réception de notification)
 
 Scrum
 
