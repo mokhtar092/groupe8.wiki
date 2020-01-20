@@ -172,6 +172,7 @@ Product Backlog : [Google Docs du Product Backlog (cahier des charges écrit ave
 
 **Sprint 1**
 ***
+2 janvier au 27 janvier
 
 
 
@@ -186,6 +187,7 @@ Rétrospective du printemps
 
 **Sprint 2**
 ***
+27 janvier au 3 février
 
 
 
@@ -200,6 +202,7 @@ Rétrospective du printemps
 
 **Sprint 3**
 ***
+3 février au 10 février
 
 
 
