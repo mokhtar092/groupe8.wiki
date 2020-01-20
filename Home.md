@@ -151,7 +151,9 @@ Nous allons utiliser l'API 16 Jelly Bean parce que c'est dire la version 4.1 qui
 
 ## _**Calendrier**_
 
-
+_**Sprint 1 - 20 janvier au 27 janvier**_
+_**Sprint 2 - 27 janvier au 3 février**_
+_**Sprint 3 - 3 février au 10 février**_
 
 
 
@@ -172,7 +174,7 @@ Product Backlog : [Google Docs du Product Backlog (cahier des charges écrit ave
 
 **Sprint 1**
 ***
-_**2 janvier au 27 janvier**_
+
 
 
 
@@ -187,7 +189,7 @@ Rétrospective du printemps
 
 **Sprint 2**
 ***
-_**27 janvier au 3 février**_
+
 
 
 
@@ -202,7 +204,7 @@ Rétrospective du printemps
 
 **Sprint 3**
 ***
-_**3 février au 10 février**_
+
 
 
 
