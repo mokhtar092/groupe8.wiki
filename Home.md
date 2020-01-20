@@ -152,7 +152,9 @@ Nous allons utiliser l'API 16 Jelly Bean parce que c'est dire la version 4.1 qui
 ## _**Calendrier**_
 
 _**Sprint 1 - 20 janvier au 27 janvier**_
+
 _**Sprint 2 - 27 janvier au 3 février**_
+
 _**Sprint 3 - 3 février au 10 février**_
 
 
