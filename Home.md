@@ -207,10 +207,22 @@ Démo Sprint
 
 
 Planification du sprint
+_**Sprint goal :**_ 
+
+**US4** (gestion des utilisateurs)
+
+**US6** (message) 
+
+**US7** (validation des paysans)
 
 Scrum
 
-Démo Sprint - vidéo et apk (ou équivalent)
+Démo Sprint 
+ 
+ [apk]() 
+
+[video]()
+
 
 Rétrospective du printemps
 
