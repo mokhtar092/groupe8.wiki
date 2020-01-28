@@ -134,7 +134,7 @@ Nous allons utiliser l'API 16 Jelly Bean parce que c'est dire la version 4.1 qui
 
 ##  _**SWOT**_
 
-1. cette application a pour force d’être le pionnier dans ce domaine au Sénégal. Cependant,
+1. cette application a pour force d’être le pionnier dans ce domaine au Sénégal. 
 
 
 
