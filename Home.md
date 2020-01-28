@@ -207,6 +207,7 @@ Démo Sprint
 
 
 Planification du sprint
+
 _**Sprint goal :**_ 
 
 **US4** (gestion des utilisateurs)
