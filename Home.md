@@ -227,6 +227,8 @@ Démo Sprint
 
 Rétrospective du printemps
 
+**Sprint 2 Rétrospective**
+
 [ici](https://github.com/mokhtar092/groupe8/wiki/Sprint-2-R%C3%A9trospective)
 
 **Sprint 3**
