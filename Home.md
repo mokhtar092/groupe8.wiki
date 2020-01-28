@@ -225,7 +225,7 @@ Démo Sprint
 [video]()
 
 
-Rétrospective du printemps
+
 
 **Sprint 2 Rétrospective**
 
