@@ -4,7 +4,7 @@
 
 **US1, US2,**
 
-**US3(en attente)**
+**US3 (en progrès)**
 
 ### **Nombre de US implantées versus planifiées;**    
 
