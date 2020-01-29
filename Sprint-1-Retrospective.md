@@ -34,6 +34,8 @@ les deux users Story on été bien fait;   Ainsi que la vidéos sur YouTube et l
 
 ### **Qu'est ce que l'équipe devrait améliorer ?**
 
+on doit terminer le user Story US3
+
 ### **Qualité et évolution du Product Backlog;**
 
 Borndown chart;
