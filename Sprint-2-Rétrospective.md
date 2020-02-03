@@ -28,6 +28,6 @@ Qualité et évolution du Product Backlog;
 
 [Borndown chart](https://github.com/sada1995/sada1995mobile)
 
-![Burndown Chart](https://docs.google.com/document/d/19zLe2p2PCvkVYBo58fAYXoTHsCHUL8QMkhz5RGUtBIk/edit)
+[Burndown Chart](https://docs.google.com/document/d/19zLe2p2PCvkVYBo58fAYXoTHsCHUL8QMkhz5RGUtBIk/edit)
 
 Statistics de GitHub;
