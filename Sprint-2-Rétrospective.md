@@ -26,6 +26,6 @@ on doit de terminer L'US4 et US3
 
 Qualité et évolution du Product Backlog;
 
-Borndown chart;
+[Borndown chart](https://github.com/sada1995/sada1995mobile)
 
 Statistics de GitHub;
