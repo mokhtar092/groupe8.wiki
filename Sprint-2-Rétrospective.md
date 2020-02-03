@@ -1,14 +1,28 @@
 Sprint goal
 
-US Implantees:
+**US4** (gestion des utilisateurs)
+
+**US6**  (Notification du Gestionnaire)
+
+**US7** (validation des paysans)
+
+**US Implantées:**  
 
 Nombre de US implantées versus planifiées;
 
-Quels sont les problèmes rencontres par l'équipe ?
+**2**
+
+Quels sont les problèmes rencontrés par l'équipe ?
+
+on a rencontré des problèmes pour intégrer L'API SMS orange sur l'application
 
 Qu'est ce que l'équipe fait bien ?
 
+les deux users Story: US6 et US7 on été  fait, Ainsi que la vidéos sur YouTube et le push des APKs sous github
+
 Qu'est ce que l'équipe devrait améliorer ?
+
+on doit de terminer L'US4 et US3
 
 Qualité et évolution du Product Backlog;
 
