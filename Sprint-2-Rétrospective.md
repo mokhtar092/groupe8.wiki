@@ -18,7 +18,7 @@ on a rencontré des problèmes pour intégrer L'API SMS orange sur l'application
 
 Qu'est ce que l'équipe fait bien ?
 
-les deux users Story: US6 et US7 on été  fait, Ainsi que la vidéos sur YouTube et le push des APKs sous github
+les deux users Story: US6 et US7 on été bien fait, Ainsi que la vidéos sur YouTube et le push des APKs sous github
 
 Qu'est ce que l'équipe devrait améliorer ?
 
