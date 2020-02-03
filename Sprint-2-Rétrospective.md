@@ -14,7 +14,7 @@ Nombre de US implantées versus planifiées;
 
 Quels sont les problèmes rencontrés par l'équipe ?
 
-on a rencontré des problèmes pour intégrer L'API SMS orange sur l'application
+on a rencontré des problèmes pour intégrer L'API SMS orange sur l'application et pour le US4 : un probléme de filtrage des utilisateurs dans firebase.
 
 Qu'est ce que l'équipe fait bien ?
 
