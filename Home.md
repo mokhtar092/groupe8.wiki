@@ -214,7 +214,7 @@ _**Sprint goal :**_
 
 **US7** (validation des paysans)
 
-Scrum
+[Scrum](https://app.slack.com/client/TPYJT09S8/CRNF4078Q)
 
 Démo Sprint 
  
@@ -250,7 +250,7 @@ Planification du sprint
 
 **US11**(renseigner sur le prix)
 
-Scrum
+[Scrum](https://app.slack.com/client/TPYJT09S8/CRNF4078Q)
 
 Démo Sprint
 
