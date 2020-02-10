@@ -12,18 +12,18 @@
 
 ### **Nombre de US implantées versus planifiées;**    
 
-
+4
 
 ### **Quels sont les problèmes rencontres par l'équipe ?**
 
-
+problème pour mettre en place une authentification personnalisé pour chaque utilisateurs.
 
 ### **Qu'est ce que l'équipe fait bien ?**
 
-
+l’équipe à fait les US 4,9,10,11
 ### **Qu'est ce que l'équipe devrait améliorer ?**
 
-
+Le US4 est à améliorer pour des soucis de sécurité pour lApp
 
 ### **Qualité et évolution du Product Backlog;**
 
