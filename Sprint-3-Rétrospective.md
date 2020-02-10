@@ -27,6 +27,6 @@ Le US4 est à améliorer pour des soucis de sécurité pour lApp
 
 ### **Qualité et évolution du Product Backlog;**
 
-Borndown chart;
+[Borndown chart 3](https://github.com/sada1995/sada1995mobile)
 
 Statistics de GitHub;
