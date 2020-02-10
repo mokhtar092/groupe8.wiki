@@ -20,7 +20,7 @@ Problème pour mettre en place une authentification personnalisé pour chaque ut
 
 ### **Qu'est ce que l'équipe fait bien ?**
 
-L’équipe à fait les US 4,9,10,11
+L’équipe à fait les US 4,9,10 et 11.
 ### **Qu'est ce que l'équipe devrait améliorer ?**
 
 Le US4 est à améliorer pour des soucis de sécurité pour lApp
