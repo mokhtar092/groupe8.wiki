@@ -29,6 +29,6 @@ Le US4 est à améliorer pour des soucis de sécurité pour lApp
 
 [Borndown chart 3](https://github.com/sada1995/sada1995mobile)
 
-[Burndown Chart](https://github.com/mokhtar092/groupe8/commit/033ce6d32eca4797b83b988af2236fad0a8f2788)
+![Burndown Chart 3](https://github.com/mokhtar092/groupe8/blob/master/burn.jpg)
 
 Statistics de GitHub;
