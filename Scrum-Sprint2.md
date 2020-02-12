@@ -11,16 +11,20 @@ permettre de faire plusieurs tâches exemple gérer la validation des paysans.
 Sada ANNE
 
  1) Qu'est ce que vous avez fait depuis lundi? 
+Comme je l'ai precise au niveau de notre baglog sprint 2 de lundi à jeudi on devait faire cours , malheureusement  y'avait
+ 
+gréve le mercredi aussi y'a un devoir d'algo et complexité que je prépare en paralelle pour mardi prochain ,  j'en
 
-Je suis toujours entrain d'affiner US4 qui s'intitule gestion des utilisateurs.
+profiter les nuits pour faire des recherches et de la documentation .
 
  2) Qu'est ce que vous devez faire d'ici lundi?
+Depuis hier j'ai commencé à coder  . Je pense que d'ici demain cela devrait etre en place (US4)  et si c'est le cas je 
 
-Finir le US4 et mettre en place ce qu'il faut pour la presentation .
+vais commencer avec un autre user stories pour gagner du temps sur ce qui suit .
 
 3) Quels sont les problemes que vous rencontrez?
 
-Actuellement j'ai pas de probléme, je pense sur le bon chemin pour terminer l'US.
+Bon j'usquici je n'ai pas de probléme ( juste quelles mise à jour android que l'on me signale).
 
 Mamadou makhtar MBAYE
 
