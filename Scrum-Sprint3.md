@@ -15,13 +15,18 @@ Actuellement j'ai pas de probléme, je pense sur le bon chemin pour terminer l'U
 
 Mamadou makhtar MBaYE
 
-1)	Qu'est-ce que vous avez fait depuis lundi ?
+1)Qu'est-ce que vous avez fait depuis lundi ?
+
 Depuis lundi :
+
 On essayait de voir avec L’API sms orange. Ils m’ont envoyé un
 Mail me proposant de suivre certains processus, mais je voyais que je risquais de perdre beaucoup de temps. On avait décidé donc de faire les notifications du paysan comme des notifications du Gestionnaire (US6). Un espace chat via le quel les chefs de villages peuvent envoyer des notifications aux paysans.
+
 2 )Qu’est ce vous devez faire d’ici lundi ?
+
 Terminer l’interface d’envoi de notification du chef de village US3
 
 3)Quels sont les problèmes que vous rencontrez ?
+
 On avait rencontré des problèmes avec le firebase. Mais je pense que sa va se régler  
 
