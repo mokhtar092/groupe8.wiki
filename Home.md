@@ -66,11 +66,10 @@ Semence Distribution est une application qui va gérer la distribution des semen
 
 
 
-**Les utilisateurs ciblés sont les cultivateurs, les gestionnaires d’entrepôts, les chefs de village (ou de quartier), et le ministère.**
+Les utilisateurs ciblés sont les cultivateurs, les gestionnaires d’entrepôts, les chefs de village (ou de quartier), et le ministère.
 
 
-
-**Par exemple, un cultivateur Samba, cultive un champs d’arachide pendant l’hivernage .Comme il aura besoin de l’arachide et de l’engrais,il aimerait utiliser une Application pour faire une demande d’obtention de semence et d’engrais, de suivre l’évolution de sa demande ,et de recevoir des notifications en guise d’informations.**
+Par exemple, un cultivateur Samba, cultive un champs d’arachide pendant l’hivernage .Comme il aura besoin de l’arachide et de l’engrais,il aimerait utiliser une Application pour faire une demande d’obtention de semence et d’engrais, de suivre l’évolution de sa demande ,et de recevoir des notifications en guise d’informations.
 
 
 
