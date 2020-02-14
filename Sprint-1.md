@@ -1,4 +1,4 @@
-## Sprint 1
+## **Sprint 1**
 
 Planification du sprint
 
@@ -12,7 +12,7 @@ US3 (Réception de notification)
 
 Scrum En ligne sur Slack
 
-**Démo Sprint**
+## **Démo Sprint**
 
 ## [APK](https://github.com/mokhtar092/groupe8/wiki/APK-Sprint1)
 
