@@ -4,7 +4,7 @@
 
 Planification du sprint
 
-## **Sprint goal :**
+## Sprint goal :
 
 **US4** (gestion des utilisateurs)
 
@@ -16,7 +16,7 @@ Planification du sprint
 
 **Démo Sprint **
  
-## **[apk](https://github.com/mokhtar092/groupe8) **
+## [apk](https://github.com/mokhtar092/groupe8) 
 
 ## **[video](https://www.youtube.com/watch?v=D53Ea31dJbk)**
 
