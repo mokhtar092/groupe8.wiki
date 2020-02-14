@@ -111,7 +111,7 @@ _**Sprint 3 - 3 février au 10 février**_
 
 ## **[Sprint2](https://github.com/mokhtar092/groupe8/wiki/Sprint-2)**
 
-[Sprint3](https://github.com/mokhtar092/groupe8/wiki/Sprint-3)
+## **[Sprint3](https://github.com/mokhtar092/groupe8/wiki/Sprint-3)**
 
 **Présentation finale**
 ***
