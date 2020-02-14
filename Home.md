@@ -1,5 +1,5 @@
 
-### **Nom de l'application :** Semence Distribution
+### **Nom de l'application : Semence Distribution**
 
 
 ![](https://github.com/mokhtar092/ARCHITECTURE-ET-DESIGN/blob/master/sem2.PNG)
