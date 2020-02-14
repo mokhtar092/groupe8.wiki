@@ -50,8 +50,7 @@ offrant un suivi en temps réel des commandes effectuées.
 7. Elle permet un contrôle spécifique distinguant les cultivateurs et les non cultivateurs par l’avis du chef de village
 (ou du chef de quartier) qui aura à spécifier et à valider la demande de tout habitant dans sa localité.
 
-
-# **[Problématiques](https://github.com/mokhtar092/groupe8/wiki/Probl%C3%A8matique-:)**
+## **[Problématiques](https://github.com/mokhtar092/groupe8/wiki/Probl%C3%A8matique-:)**
 ***
 
 
