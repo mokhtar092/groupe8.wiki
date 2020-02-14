@@ -14,10 +14,10 @@ Scrum En ligne sur Slack
 
 Démo Sprint
 
-apk
+[APK](https://github.com/mokhtar092/groupe8/wiki/APK-Sprint1)apk
 
-Video Lien
+[Video Lien](https://youtu.be/ib4TVCZBMZI)
 
 Sprint 1 Rétrospective
 
-ici
+[ici](https://github.com/mokhtar092/groupe8/wiki/Sprint-1-Retrospective)
