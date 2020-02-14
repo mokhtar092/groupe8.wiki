@@ -1,0 +1,1 @@
+[APK Semence Distribution](https://github.com/mokhtar092/groupe8/blob/master/semence.jks)
