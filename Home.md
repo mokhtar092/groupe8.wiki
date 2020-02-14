@@ -105,29 +105,8 @@ _**Sprint 3 - 3 février au 10 février**_
 
 
 **Sprint 1**
-***
-Planification du sprint
 
-_**Sprint goal :**_ 
-
-**US1** (Interface paysan)
-
-**US2** (Expérience utilisateur pour le paysan) 
-
-**US3** (Réception de notification)
-
-Scrum
-En ligne sur Slack
-
-Démo Sprint
-
-[apk](https://github.com/mokhtar092/groupe8)
-
-[Video Lien](https://youtu.be/ib4TVCZBMZI)
-
-**Sprint 1 Rétrospective**
-
- [ici](https://github.com/mokhtar092/groupe8/wiki/Sprint-1-Retrospective)
+ 
 
 
 **Sprint 2**
