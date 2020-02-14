@@ -76,28 +76,7 @@ Par exemple, un cultivateur Samba, cultive un champs d’arachide pendant l’h
 ## [ Résultat de l’enquête](https://github.com/mokhtar092/groupe8/wiki/R%C3%A9sultat-de-l%E2%80%99enqu%C3%AAte)
 
 
-##[## _**Technologies API utilisés et SWOT**_](https://github.com/mokhtar092/groupe8/wiki/Technologies-API-utilis%C3%A9s-et-SWOT)  
-_**Technologies API utilisés**_
-
-Nous allons utiliser l'API 16 Jelly Bean parce que c'est dire la version 4.1 qui permet d'avoir accès à 99.2% des appareils qui est donc la meilleure option à prendre.
-
-[Lien :  http://developer.android.com/about/dashboards/index.html ]( http://developer.android.com/about/dashboards/index.html )
-
-
-##  _**SWOT**_
-
-1. cette application a pour force d’être le pionnier dans ce domaine au Sénégal. 
-
-
-
-2. L’accès à l'Internet peut poser de problèmes surtout pour les paysans.
-
-
-
-3. Etant donné que l’idée est actuellement en train d’être discutée à l’assemblée nationale ,nous pourrions Bénéficier d'un accompagnement de la part du ministère.
-
-
-
+[## _**Technologies API utilisés et SWOT**_](https://github.com/mokhtar092/groupe8/wiki/Technologies-API-utilis%C3%A9s-et-SWOT)  
 
 
 ## _**Calendrier**_
