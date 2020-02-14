@@ -1,11 +1,10 @@
-**Sprint 2**
-***
+### **Sprint 2**
 
 
 
 Planification du sprint
 
-_**Sprint goal :**_ 
+## **Sprint goal :**
 
 **US4** (gestion des utilisateurs)
 
@@ -13,17 +12,15 @@ _**Sprint goal :**_
 
 **US7** (validation des paysans)
 
-[Scrum](https://app.slack.com/client/TPYJT09S8/CRNF4078Q)
+## **[Scrum](https://app.slack.com/client/TPYJT09S8/CRNF4078Q)**
 
-Démo Sprint 
+**Démo Sprint **
  
-[apk](https://github.com/mokhtar092/groupe8) 
+## **[apk](https://github.com/mokhtar092/groupe8) **
 
-[video](https://www.youtube.com/watch?v=D53Ea31dJbk)
-
-
+## **[video](https://www.youtube.com/watch?v=D53Ea31dJbk)**
 
 
 **Sprint 2 Rétrospective**
 
-[ici](https://github.com/mokhtar092/groupe8/wiki/Sprint-2-R%C3%A9trospective)
+## **[ici](https://github.com/mokhtar092/groupe8/wiki/Sprint-2-R%C3%A9trospective)**
