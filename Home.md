@@ -97,7 +97,9 @@ offrant un suivi en temps réel des commandes effectuées.
 
 ## **[Sprint3](https://github.com/mokhtar092/groupe8/wiki/Sprint-3)**
 
-[Présentation finale](https://github.com/mokhtar092/groupe8/wiki/Pr%C3%A9sentation-finale)
+## **[Présentation finale](https://github.com/mokhtar092/groupe8/wiki/Pr%C3%A9sentation-finale)**
+***
+
 
 
 
