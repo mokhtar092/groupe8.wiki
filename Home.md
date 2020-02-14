@@ -51,7 +51,7 @@ offrant un suivi en temps réel des commandes effectuées.
 (ou du chef de quartier) qui aura à spécifier et à valider la demande de tout habitant dans sa localité.
 
 
-## **[Problématiques](https://github.com/mokhtar092/groupe8/wiki/Probl%C3%A8matique-:)**
+# **[Problématiques](https://github.com/mokhtar092/groupe8/wiki/Probl%C3%A8matique-:)**
 ***
 
 
@@ -62,8 +62,6 @@ offrant un suivi en temps réel des commandes effectuées.
 
 ## **[Technologies API utilisés et SWOT](https://github.com/mokhtar092/groupe8/wiki/Technologies-API-utilis%C3%A9s-et-SWOT)**
 ***
-
-
 
 ## **Calendrier**
 ***
