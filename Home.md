@@ -55,10 +55,14 @@ offrant un suivi en temps réel des commandes effectuées.
 ***
 
 
-# **[ Résultat de l’enquête](https://github.com/mokhtar092/groupe8/wiki/R%C3%A9sultat-de-l%E2%80%99enqu%C3%AAte)**
+## **[ Résultat de l’enquête](https://github.com/mokhtar092/groupe8/wiki/R%C3%A9sultat-de-l%E2%80%99enqu%C3%AAte)**
+***
 
 
-# **[Technologies API utilisés et SWOT](https://github.com/mokhtar092/groupe8/wiki/Technologies-API-utilis%C3%A9s-et-SWOT)**  
+
+## **[Technologies API utilisés et SWOT](https://github.com/mokhtar092/groupe8/wiki/Technologies-API-utilis%C3%A9s-et-SWOT)**
+***
+
 
 
 ## _**Calendrier**_
