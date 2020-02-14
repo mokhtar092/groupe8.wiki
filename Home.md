@@ -68,11 +68,11 @@ offrant un suivi en temps réel des commandes effectuées.
 ## **Calendrier**
 ***
 
-`_**Sprint 1 - 20 janvier au 27 janvier**_`
+`Sprint 1 - 20 janvier au 27 janvier`
 
-`_**Sprint 2 - 27 janvier au 3 février**_`
+`Sprint 2 - 27 janvier au 3 février`
 
-`_**Sprint 3 - 3 février au 10 février**_`
+`Sprint 3 - 3 février au 10 février`
 
 
 
