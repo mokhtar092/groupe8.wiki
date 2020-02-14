@@ -14,7 +14,7 @@ Planification du sprint
 
 ## **[Scrum](https://app.slack.com/client/TPYJT09S8/CRNF4078Q)**
 
-**Démo Sprint **
+## Démo Sprint 
  
 ## [apk](https://github.com/mokhtar092/groupe8) 
 
