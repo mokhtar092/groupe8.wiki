@@ -73,7 +73,7 @@ Par exemple, un cultivateur Samba, cultive un champs d’arachide pendant l’h
 
 
 
-##  Résultat de l’enquête
+## [ Résultat de l’enquête](https://github.com/mokhtar092/groupe8/wiki/R%C3%A9sultat-de-l%E2%80%99enqu%C3%AAte)
 
 
 ##  _**Technologies API utilisés**_
