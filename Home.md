@@ -74,11 +74,11 @@ offrant un suivi en temps réel des commandes effectuées.
 
 
 
- ## _**Product Backlog**_ : [Google Docs du Product Backlog (cahier des charges écrit avec des user stories)](https://docs.google.com/spreadsheets/d/1v81TBlCTDe3mPhVsIs7OZp9KwL3TcGgmCKUfhoOXld4/edit?usp=sharing)
+ ## Product Backlog : [Google Docs du Product Backlog (cahier des charges écrit avec des user stories)](https://docs.google.com/spreadsheets/d/1v81TBlCTDe3mPhVsIs7OZp9KwL3TcGgmCKUfhoOXld4/edit?usp=sharing)
 
 
 
-[Lien de l'architecture et le design](https://github.com/mokhtar092/groupe8/wiki/Architecture-et-Design)
+## [Lien de l'architecture et le design](https://github.com/mokhtar092/groupe8/wiki/Architecture-et-Design)
 
 
 
