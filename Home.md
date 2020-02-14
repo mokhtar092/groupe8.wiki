@@ -4,10 +4,7 @@
 
 
 
-![](https://github.com/mokhtar092/ARCHITECTURE-ET-DESIGN/blob/master/sem2.PNG)
-
-
-_**Equipe**_: Equipe 8-semences
+## **Equipe: Equipe 8-semences**
 
 
 **Mamadou Makhtar Mbaye** | mbayemakhtar38@gmail.com
