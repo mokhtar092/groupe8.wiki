@@ -74,7 +74,7 @@ offrant un suivi en temps réel des commandes effectuées.
 
 
 
- ## Product Backlog : [Google Docs du Product Backlog (cahier des charges écrit avec des user stories)](https://docs.google.com/spreadsheets/d/1v81TBlCTDe3mPhVsIs7OZp9KwL3TcGgmCKUfhoOXld4/edit?usp=sharing)
+## [ Product Backlog](https://docs.google.com/spreadsheets/d/1v81TBlCTDe3mPhVsIs7OZp9KwL3TcGgmCKUfhoOXld4/edit?usp=sharing)
 
 
 
