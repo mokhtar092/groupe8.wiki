@@ -38,7 +38,9 @@ on doit terminer le user Story US3
 
 ### **Qualité et évolution du Product Backlog;**
 
-Borndown chart;
+
+
+[Borndown chart](https://github.com/sada1995/sada1995mobile/blob/master/BurndownSprint1.PNG)
 
 
 
