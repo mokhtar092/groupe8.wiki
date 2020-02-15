@@ -25,7 +25,7 @@ Son but est de permettre une distribution équitable et sécurisé des semences 
 offrant un suivi en temps réel des commandes effectuées.
 
 
-[Fonctionnalités](https://github.com/mokhtar092/groupe8/wiki/Fonctionnalit%C3%A9s)
+# # **[Fonctionnalités](https://github.com/mokhtar092/groupe8/wiki/Fonctionnalit%C3%A9s)**
 ***
 
 
